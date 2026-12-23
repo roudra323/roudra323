@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://roudra323.vercel.app/"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/hero.svg" width="100%" alt="I build full stack web apps, from the interface down to the smart contracts."></a>
+  <a href="https://roudra323.vercel.app/"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/hero.svg" width="100%" alt="Asir Shahriar Roudra, Full Stack &amp; Blockchain Engineer in Dhaka. I build full stack web apps, with or without a blockchain. Open to full stack and blockchain roles: remote, on-site or relocation."></a>
 </p>
 
 <p align="center">
@@ -12,29 +12,31 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/h-about-light.svg"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/h-about-dark.svg" width="100%" alt="What I do"></picture>
 
-I build the off-chain half of on-chain products: indexers that never miss a block, APIs that stay in sync with the chain, and frontends that make signing a transaction feel boring (in a good way).
+I build web apps and the data services behind them, mostly in TypeScript, with Python and Go. I also write smart contracts in Solidity.
 
-- **Deepchain Labs** (Jan 2026 – now): built the **Krown Validator Platform** end to end (NestJS + Next.js, ~75K LOC), with **$350K+ staked** through it. Gap-free, self-healing EVM indexer, resumable backfill, and a reusable wagmi + viem transaction hook.
-- **VDEX** (2025): Go backend for a perpetual DEX with **1,000+ active traders**: position netting and new trading pairs with data-source failover.
+- **Deepchain Labs** (Jan – Nov 2026)
+  - **Kazentic**, a project management and HR platform: built the CRM, HR documents, storage, leave management and global search end to end, and worked on the task manager's Gantt, timeline, calendar, table, workload, people and activity tabs.
+  - **Krown**, a validator staking platform (NestJS + Next.js, ~75K LOC) with **$350K+ staked** through it: built the APIs, the frontend and the contract integration, plus an event indexer that reconnects and catches up by itself after an outage.
+- **VDEX** (Jun – Sep 2025, internship): Go backend for a perpetuals exchange with **1,000+ active users**. Added position netting, and new trading pairs that pull price history from other sources when the main one has none.
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/h-projects-light.svg"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/h-projects-dark.svg" width="100%" alt="Projects"></picture>
 
 <p align="center">
-  <a href="https://github.com/roudra323/Gapless"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-gapless-light.svg"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-gapless-dark.svg" width="49%" alt="Gapless"></picture></a>
-  <a href="https://github.com/roudra323/HeatMapV2"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-heatmap-light.svg"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-heatmap-dark.svg" width="49%" alt="HeatMap"></picture></a>
+  <a href="https://github.com/roudra323/RoadCast"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-roadcast-light.svg"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-roadcast-dark.svg" width="49%" alt="RoadCast: compares truck routes and checks the weather for the hour the truck reaches each point"></picture></a>
+  <a href="https://github.com/roudra323/Gapless"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-gapless-light.svg"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-gapless-dark.svg" width="49%" alt="Gapless: a blockchain event indexer that keeps its data complete when things crash"></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/roudra323/Chitchat-DApp-Project"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-chitchat-light.svg"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-chitchat-dark.svg" width="49%" alt="ChitChat"></picture></a>
-  <a href="https://github.com/roudra323/Delta-Neutral-Vault-GMX"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-gmx-light.svg"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-gmx-dark.svg" width="49%" alt="Delta-Neutral Vault GMX"></picture></a>
+  <a href="https://github.com/roudra323/HeatMapV2"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-heatmap-light.svg"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-heatmap-dark.svg" width="49%" alt="HeatMap: finds the people behind crypto trades and groups them by how they behave"></picture></a>
+  <a href="https://github.com/roudra323/Delta-Neutral-Vault-GMX"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-gmx-light.svg"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-gmx-dark.svg" width="49%" alt="Delta-Neutral Vault GMX: a vault that earns GMX V2 funding fees while staying hedged against price moves"></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/roudra323/ZKAuth"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-zkauth-light.svg"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-zkauth-dark.svg" width="49%" alt="ZKAuth"></picture></a>
-  <a href="https://github.com/roudra323/Foundry_StableCoin"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-dsc-light.svg"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-dsc-dark.svg" width="49%" alt="DSC Stablecoin"></picture></a>
+  <a href="https://github.com/roudra323/ZKAuth"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-zkauth-light.svg"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-zkauth-dark.svg" width="49%" alt="ZKAuth: prove your age from your passport without revealing anything else"></picture></a>
+  <a href="https://github.com/roudra323/Ledgerline"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-ledgerline-light.svg"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/proj-ledgerline-dark.svg" width="49%" alt="Ledgerline: a payment system with a double-entry ledger"></picture></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/h-stack-light.svg"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/h-stack-dark.svg" width="100%" alt="Tech stack"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/stack-light.svg"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/stack-dark.svg" width="100%" alt="Backend: NestJS, Go, Node.js, PostgreSQL, Redis, Python. Frontend: Next.js, React, TypeScript, wagmi + viem, TailwindCSS. Smart contracts: Solidity, Foundry, Hardhat, Chainlink, IPFS. Infra: Docker, Kubernetes, Terraform, GitHub Actions, Grafana."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/stack-light.svg"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/stack-dark.svg" width="100%" alt="Backend: NestJS, Node.js, Go, Python, Django, PostgreSQL, MongoDB, Redis. Frontend: TypeScript, React, Next.js, TailwindCSS, React Native. Smart contracts: Solidity, Foundry, Hardhat, Chainlink, IPFS, wagmi + viem. Infra: Docker, Kubernetes, Terraform, Azure, GitHub Actions, Grafana."></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/h-stats-light.svg"><img src="https://raw.githubusercontent.com/roudra323/roudra323/main/assets/h-stats-dark.svg" width="100%" alt="GitHub stats"></picture>
 
